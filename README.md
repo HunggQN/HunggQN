@@ -25,8 +25,8 @@
 ## **📊 Github Stats**
 <div align="center">
   <a target="_blank" href="https://github.com/HunggQN">
-    <img width="48%" src="https://streak-stats.demolab.com?user=HunggQN&theme=transparent&hide_border=true&background=%230D1117"/>
-    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HunggQN&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact"/>
+    <img width="48%" src="https://streak-stats.demolab.com?user=HunggQN&theme=transparent&hide_border=true&background=%230D1117&v=2"/>
+    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HunggQN&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact&v=2"/>
   </a>
 </div>
 
